@@ -36,10 +36,9 @@ currentTarget --> The element which the listener is attched.
 6. reverse() --> Reverses the order of the elements of an array and returns the reversed array.
 7. sort() --> Array.sort() sorts the elements of an array and returns the sorted array. (by default it considers alphabetical order)
 
-
- ex:- 
-a = [2,111,3];
-a.sort(function(a,b){return a-b})  // performs numerical order
+      ex:-  
+      a = [2,111,3];
+      a.sort(function(a,b){return a-b})  // performs numerical order
 
 8.concat()
 
