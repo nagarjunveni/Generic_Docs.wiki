@@ -33,6 +33,26 @@ currentTarget --> The element which the listener is attched.
 3. unshift() --> insert an element at the beginning of an array
 4. shift() --> To shift all elements down to an index one lower than their current index.
 5. join() -->  converts all the elements to strings and concates them.
-6. 
+6. reverse() --> Reverses the order of the elements of an array and returns the reversed array.
+7. sort() --> Array.sort() sorts the elements of an array and returns the sorted array. (by default it considers alphabetical order)
+
+
+ ex:- 
+a = [2,111,3];
+a.sort(function(a,b){return a-b})  // performs numerical order
+
+8.concat()
+
+
+Ex:- 
+	var a = [1,2,3];
+	a.concat(4, 5) // Returns [1,2,3,4,5]
+	a.concat([4,5]); // Returns [1,2,3,4,5]
+	a.concat([4,5],[6,7]) // Returns [1,2,3,4,5,6,7]
+	a.concat(4, [5,[6,7]]) // Returns [1,2,3,4,5,[6,7]]
+
+ concat() does not modify the array on which it is invoked.
+
+
 
 
