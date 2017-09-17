@@ -27,3 +27,12 @@ currentTarget --> The element which the listener is attched.
 * Object.isFrozen() to determine if an object is frozen
 
 ***
+## Array Functions
+1. delete a[1]  --> deleting array elements
+2. pop() --> delete an element from end of the array
+3. unshift() --> insert an element at the beginning of an array
+4. shift() --> To shift all elements down to an index one lower than their current index.
+5. join() -->  converts all the elements to strings and concates them.
+6. 
+
+
