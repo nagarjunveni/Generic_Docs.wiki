@@ -14,3 +14,16 @@ target --> The actual event that triggered the event
 currentTarget --> The element which the listener is attched.
 
 ***
+4. Object.seal()
+* It makes the object non extensible.
+* Existing properties cannot be deleted or configured.
+* Object.isSealed() to determine whether an object is sealed
+
+***
+5.Object.freeze()
+* It makes the object non extensible.
+* Existing properties cannot be deleted or configured.
+* It makes all the data properties read only.
+* Object.isFrozen() to determine if an object is frozen
+
+***
