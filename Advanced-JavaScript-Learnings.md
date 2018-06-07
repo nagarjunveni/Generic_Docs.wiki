@@ -24,6 +24,14 @@
 * Declaration and Initialization happens at different times even though written as a single statement
 * JIT (Just In Time Compiler) - Ignores the function declaration if its never used any where.
 * Non declared variable will be created in the global scope in **"non-strict"** mode and it throws an error in **"Strict"** mode
+* undefined is not equals to undeclared (undefined implies the variable has been declared with undefined).
+* functional parameters are deemed to be the local variables.
+
+      function baz(foo){
+           foo = "test";
+      }
+
+
 
 
 
