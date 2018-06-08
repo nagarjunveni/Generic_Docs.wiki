@@ -28,11 +28,29 @@
 * functional parameters are deemed to be the local variables.
 
       function baz(foo){
-           foo = "test";
+           foo = "test"; //=> var foo = "test"
       }
 
+* named function expressions
 
+      var foo = function bar(){
 
+      }
+
+  1.  named functions can be referred from with in the function to achieve recursive functionality.
+  2.  name will be used in debugging stack traces.
+  3.  it is nice descriptive for naming a function
+
+* catch (in try/catch statement) is a block scope (all the variables declared inside a catch are catch scoped).
+
+* lexical scope and dynamic scope
+   1. lexical scope means compile type scope. No more scope changes happens after the compiler completes with its lexical phase.
+* Immediately invoked function expression (IIFE)
+* let variables will not be hoisted.
+
+### this
+* Every function, while executing, has a reference to its current execution context, called this.
+* 
 
 
 
